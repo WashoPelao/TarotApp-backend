@@ -1,0 +1,16 @@
+{
+  "RATE_LIMIT": {
+    "LIMIT_REACHED": "Ou rive nan limit tiraj yo"
+  },
+  "ERRORS": {
+    "INVALID_CARDS": "Kat yo pa valab",
+    "NO_INTERPRETATION": "Pa t posib jenere entèpretasyon an.",
+    "INTERPRETATION_ERROR": "Erè pandan entèpretasyon tiraj la"
+  },
+  "HEALTH": {
+    "STATUS_OK": "ok"
+  },
+  "LOGS": {
+    "BACKEND_RUNNING": "🃏 Backend Tarot la ap kouri sou http://0.0.0.0:{port}"
+  }
+}

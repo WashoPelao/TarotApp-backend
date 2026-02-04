@@ -1,0 +1,16 @@
+{
+  "RATE_LIMIT": {
+    "LIMIT_REACHED": "Limit für Ziehungen erreicht"
+  },
+  "ERRORS": {
+    "INVALID_CARDS": "Ungültige Karten",
+    "NO_INTERPRETATION": "Die Interpretation konnte nicht erzeugt werden.",
+    "INTERPRETATION_ERROR": "Fehler bei der Interpretation der Legung"
+  },
+  "HEALTH": {
+    "STATUS_OK": "ok"
+  },
+  "LOGS": {
+    "BACKEND_RUNNING": "🃏 Tarot-Backend läuft unter http://0.0.0.0:{port}"
+  }
+}

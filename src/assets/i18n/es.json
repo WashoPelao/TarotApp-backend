@@ -1,0 +1,16 @@
+{
+  "RATE_LIMIT": {
+    "LIMIT_REACHED": "Límite de tiradas alcanzado"
+  },
+  "ERRORS": {
+    "INVALID_CARDS": "Cartas inválidas",
+    "NO_INTERPRETATION": "No se pudo generar interpretación.",
+    "INTERPRETATION_ERROR": "Error interpretando la tirada"
+  },
+  "HEALTH": {
+    "STATUS_OK": "ok"
+  },
+  "LOGS": {
+    "BACKEND_RUNNING": "🃏 Backend Tarot corriendo en http://0.0.0.0:{port}"
+  }
+}

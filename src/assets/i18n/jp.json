@@ -1,0 +1,16 @@
+{
+  "RATE_LIMIT": {
+    "LIMIT_REACHED": "占いの回数制限に達しました"
+  },
+  "ERRORS": {
+    "INVALID_CARDS": "無効なカードです",
+    "NO_INTERPRETATION": "解釈を生成できませんでした。",
+    "INTERPRETATION_ERROR": "占いの解釈中にエラーが発生しました"
+  },
+  "HEALTH": {
+    "STATUS_OK": "ok"
+  },
+  "LOGS": {
+    "BACKEND_RUNNING": "🃏 タロットバックエンドが http://0.0.0.0:{port} で起動中"
+  }
+}

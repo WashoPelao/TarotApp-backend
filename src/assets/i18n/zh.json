@@ -1,0 +1,16 @@
+{
+  "RATE_LIMIT": {
+    "LIMIT_REACHED": "已达到抽牌次数限制"
+  },
+  "ERRORS": {
+    "INVALID_CARDS": "无效的牌",
+    "NO_INTERPRETATION": "无法生成解读。",
+    "INTERPRETATION_ERROR": "解读牌阵时出错"
+  },
+  "HEALTH": {
+    "STATUS_OK": "ok"
+  },
+  "LOGS": {
+    "BACKEND_RUNNING": "🃏 塔罗后台正在运行：http://0.0.0.0:{port}"
+  }
+}
